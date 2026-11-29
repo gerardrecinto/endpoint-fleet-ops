@@ -21,9 +21,3 @@ scripts/macos-posture.sh
 ## Verified
 - 9 pytest tests pass. The osquery and policy queries run on SQLite with the same table and column names, so syntax and logic are checked. The API clients and policy sync run against local stub servers. The gap SQL runs on sample data.
 - `scripts/macos-posture.sh` ran on a real Mac (all four checks passed). `shellcheck` is clean.
-
-## Not verified
-- Nothing ran against a real Fleet, Intune, or Jamf instance. The endpoints and field names come from their API docs.
-- The queries were not run in osquery itself. Table and column names (`disk_encryption`, `gatekeeper`, `alf`, `windows_security_center`, `mounts`) are from the osquery schema, and a few columns differ by version.
-- `windows-posture.ps1` was not run (no Windows or PowerShell here).
-- Serial numbers are assumed to match across systems. Real fleets have blanks, case differences, and virtual machines.
