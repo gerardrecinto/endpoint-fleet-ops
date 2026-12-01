@@ -1,5 +1,7 @@
 # endpoint-fleet-ops
 
+**Live site:** [https://gerardrecinto.github.io/endpoint-fleet-ops/](https://gerardrecinto.github.io/endpoint-fleet-ops/)
+
 Check Windows and macOS laptops from four angles and find the gaps between them: osquery for state, Fleet for policies, Intune and Jamf for enrollment and compliance.
 
 | Piece | Files |
